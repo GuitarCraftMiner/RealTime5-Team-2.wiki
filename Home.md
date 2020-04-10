@@ -1,7 +1,6 @@
-Welcome to the RealTime5-Team-2 wiki!
+# Welcome to the RealTime5-Team-2 wiki!
 
-# Real Time Embedded Programming 5 Team 2 
-**Members**
+**Team Members**
   - Cheren Chin
   - Thanchanok Juthamanee
   - Marton Szafian
