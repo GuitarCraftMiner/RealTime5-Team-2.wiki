@@ -26,10 +26,20 @@ The rotor pitch is adjusted using a single S3001 servo linked to the stationary 
 
 ![Hub Assembly](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Hub_exploded.png)
 
+The full pitch assembly can be seen below. The casing is removed to more clearly visualise the mechanism.
+
+![Mechaninsm Explained](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Mechanism_explain.png)
+
+## The blades
+
+
+
+![Turbine Blade](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Blade.png)
+
 ## Generator
 
 The last main piece of the assembly is the 'generator'. As this model is only intended to show the principles of wind turbine design, a small DC-motor is used. As a permanent magnet generator is roughly the same as a motor, only well optimised and used 'in the other direction'. Instead of creating movement from voltage, it generates a voltage, when rotated. Indeed, some real turbines can use the generator as a motor to rotate the hub when attaching the blades during assembly.
 
-![Mechaninsm Explained](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Mechanism_explain.png)
-![Turbine Blade](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Blade.png)
+As the generator is designed to run at 3750 RPM at 3.3 V, it is geared to a 2:1 ratio with the main shaft. This way, we increase the generated voltage at any giver speed of rotation by two. Although a bigger gear ratio could have been used, it would have increased the force needed to spin the rotor so the rest of the signal amplification is done electronically (see the wiki page on electronics).
+
 ![Full_Assembly](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Assembly.png)
