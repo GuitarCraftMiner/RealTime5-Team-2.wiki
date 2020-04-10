@@ -1,6 +1,6 @@
 * [Home](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki)
 
-* Software
+* Software(https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Software)
 
 * [Mechanical design](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Mechanical-Design)
   * [The idea behind the design](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Mechanical-Design#the-idea-behind-the-design)
