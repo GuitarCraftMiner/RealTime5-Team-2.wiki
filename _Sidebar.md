@@ -7,5 +7,6 @@
   * [Rotor](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Mechanical-Design#rotor)
   * [The blades](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Mechanical-Design#the-blades)
   * [Generator](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Mechanical-Design#generator)
+  * [Tower and nacelle]
 
 * [Electronics]
