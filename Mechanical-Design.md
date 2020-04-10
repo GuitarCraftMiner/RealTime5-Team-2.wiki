@@ -8,7 +8,9 @@ The inspiration for this design comes from the way helicopter blade pitch mechan
 
 To use this idea on a wind turbine, we need to simply change our frame of reference. Let us examine the requirements for maintaining a hover with a helicopter. If the air is perfectly still and uniform, all we need to do at a certain throttle setting (a fixed throttle setting assumes a constant speed of rotation regardless of the pitch setting for simplicity) is to find the blade pitch that pushes enough air to counteract the weight of the helicopter. If we were to increase the throttle, thus increasing the rotor speed, the veolume of the air pushed through the disk would increase as well. To keep the helicopter in a hover, the pitch would have to be decreased to keep the volume of air per unit time constant.
 
-In a wind turbine, the speed of the air comes from the wind, not the rotor, and the turbine is fixed so it obviously cannot hover. But pitch control of the blades is still crucial, particularly at high winds, when the turbine is at the limit of its generator capacity.
+In a wind turbine, the speed of the air comes from the wind, not the rotor, and the turbine is fixed so it obviously cannot hover. But pitch control of the blades is still crucial, particularly at high winds, when the turbine is at the limit of its generator capacity. At the limit, if the generator spins any faster, it could lead to the failure of the turbine. Thus, the speed of rotation has to be kept constant. With the turbine fixed, the only was to do this is by changing the blade pitch.
+
+Another important task of the pitch mechanism is to reduce stress on the turbine tower if the wind speed gets too high. In this case, the rotor brake is engaged to stop the turbine, while the blade pitch is adjusted to provide the least possible resistance to the wind (lowest possible lift), thus minimising the forces exerted on the tower structure.
 
 ## Rotor
 
