@@ -7,6 +7,6 @@
   * [Generator](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Mechanical-Design#generator)
   * [Tower and nacelle]
 
-* [Electronics](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Software)
+* [Electronics](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Electronics)
 
 * [Software](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Software)
