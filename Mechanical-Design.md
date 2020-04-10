@@ -24,7 +24,7 @@ The swash plate in our design uses a single ordinary ball bearing, onto which la
 
 The rotor pitch is adjusted using a single S3001 servo linked to the stationary side of the swash plate. The swash plate is then connected to the turbine hub by miniature ball joints and steel rods used primarily for radio controlled cars and planes. The hub allows the blades to rotate around only one axis. There are three miniature roller bearings withing the hub that accommodates this.
 
-
+![Hub Assembly](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Hub_exploded.png)
 
 The last main piece of the assembly is the 'generator'. As this model is only intended to show the principles of wind turbine design, a small DC-motor is used. As a permanent magnet generator is roughly the same as a motor, only well optimised and used 'in the other direction'. Instead of creating movement from voltage, it generates a voltage, when rotated. Indeed, some real turbines can use the generator as a motor to rotate the hub when attaching the blades during assembly.
 
