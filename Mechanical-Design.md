@@ -18,6 +18,12 @@ Another important task of the pitch mechanism is to reduce stress on the turbine
 
 The most crucial reguirement for the rotor is that it must be able to adjust the pitch while still for the rotation of the blades. In helicopters, this is solved by using a swash plate, which is essentially a bearings, poth parts of which are independent from the main rotor shaft. One part rotates at the same speed as the shaft, but crucially, can slide along it to adjust pitch. The other part does not rotate with respect to the main helicopted body and is connected to the servos that actuate the pitch mechanism. This is a requirement as there would be no sensible way to have the servos rotate with the blades.
 
+The swash plate in our design uses a single ordinary ball bearing, onto which laser cur pieces are attached, one onto the stationary side (outside of bearing) and one to a copper pipe attached to the rotating side (bearing inside). The exploded view of the swash late can be seen below.
+
+![Swash Plate](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Swash_exploded.png)
+
+The rotor pitch is adjusted using a single S3001 servo linked to the stationary side of the swash plate.
+
 ![Mechaninsm Explained](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Mechanism_explain.png)
 ![Turbine Blade](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Blade.png)
 ![Full_Assembly](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Assembly.png)
