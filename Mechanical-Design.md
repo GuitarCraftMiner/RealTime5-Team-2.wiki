@@ -32,7 +32,7 @@ The full pitch assembly can be seen below. The casing is removed to more clearly
 
 ## The blades
 
-
+As the project aims to be simple and low cost, the blades do not have an aerodynamic shape like their real counterparts. Instead, they are laser cut from 1 mm basswood so they are very light, and therefore the inertia of the rotor is minimised. The flat shape has a much higher drag but still provides enough torque for the model to function.
 
 ![Turbine Blade](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Blade.png)
 
