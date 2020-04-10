@@ -6,7 +6,9 @@ The model was designed using Autodesk Fusion 360 to be accessible for everyone t
 
 The inspiration for this design comes from the way helicopter blade pitch mechanisms are designed. Helicopters are controlled almost entirely by changing the orientation of the main rotor. To go forward and backward, the whole assembly is tilted to direct the generated thrust as required. This can also be done to fly sideways, although turns are coordinated by using both the main and the rear rotors. The amount of overall lift is adjusted using the collective, which changes the pitch of the blades while keeping the throttle application unchanged. This has the effect of pushing a larger volume of air through the rotor 'disk'.
 
-To use this idea on a wind turbine, we need to simply change our frame of reference.
+To use this idea on a wind turbine, we need to simply change our frame of reference. Let us examine the requirements for maintaining a hover with a helicopter. If the air is perfectly still and uniform, all we need to do at a certain throttle setting (a fixed throttle setting assumes a constant speed of rotation regardless of the pitch setting for simplicity) is to find the blade pitch that pushes enough air to counteract the weight of the helicopter. If we were to increase the throttle, thus increasing the rotor speed, the veolume of the air pushed through the disk would increase as well. To keep the helicopter in a hover, the pitch would have to be decreased to keep the volume of air per unit time constant.
+
+In a wind turbine, the speed of the air comes from the wind, not the rotor, and the turbine is fixed so it obviously cannot hover. But pitch control of the blades is still crucial, particularly at high winds, when the turbine is at the limit of its generator capacity.
 
 ## Rotor
 
