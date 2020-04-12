@@ -12,5 +12,5 @@ The blade pitch is controlled using a servo motor (S3003) which requires an elec
 
 The wiringPi library is used to generate the PWM signal from the Raspberry Pi's GPIO Pin 1. Most generic servo motors expect to see a pulse every 20 ms (50Hz) and this is set using the formula below. 
 
-(https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/pwm_formula.png)
+![pwmf](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/pwm_formula.png)
 
