@@ -10,7 +10,8 @@ The ADS1015 provides 12 bits of data (2^12=4096 levels) in binary two's compleme
 ## Blade Pitch PWM Proportional Controller
 The blade pitch is controlled using a servo motor (S3003) which requires an electric pulse of variable width (PWM) that determines the amount of movement of the shaft. The S3003 servo motor turns 45° in both directions for a total of 90° movement. The PWM signal sent to the servo motor determines the position of the shaft. The duration of the pulse turns the rotor to the desired position. 
 
-The wiringPi library is used to generate the PWM signal from the Raspberry Pi's GPIO Pin 1. Most generic servo motors expect to see a pulse every 20 ms (50Hz) and this is set using the formula below. 
+The wiringPi library is used to generate the PWM signal from the Raspberry Pi's GPIO Pin 1. Most generic servo motors expect to see a pulse every 20 ms (50Hz) and the length of the pulse determines how far they turn. The PWM frequency is set using the formula below. 
 
 ![pwmf](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/pwm_formula.PNG)
 
+To obtain a PWM frequency of 50Hz, the PWM Clock and Range is set to 192 and 2000 respectively. Servo motors often respond to pulse lengths of 0.5ms to 2.5ms. With the mechanical design of the turbine, the best range of PWM pulse length is 0.75ms (blade about 40° from perpendicular airflow) to 1.1ms (blade perpendicular to airflow). 
