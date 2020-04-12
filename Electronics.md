@@ -25,7 +25,9 @@ Table 1: Specifications of ADS1015 and the recommendded operating conditions
 
 At first ADS1015 was expected to receive analog voltage alone from the wind turbine model which is quite small, however, the result after it has been tested is not as the expectation. Therefore, it requires an amplifier which could increase the signal, LM324 which is provided by the university has been chosen for this circuit. 
 
-[ads1015](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/Documents/ads1015.pdf)
+Datasheets:
+- [ADS1015](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/Documents/ads1015.pdf)
+- [LM324](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/Documents/lm324-n.pdf)
 
 
 
