@@ -9,7 +9,8 @@
 ||M2 Ball joints|5.95||
 ||ID Brass tube|3.95||
 ||Acrylic sheets|free|Rankine Store|
-|Electronics|LM324|0.40|Rankine Store|
+|Electronics|Raspberry pi 3B|free|Course provided|
+||LM324|0.40|Rankine Store|
 ||ADS1015|9.00||
 ||S3003 Servo|5.99||
 ||Passives, wires, connectors|free|Rankine Store|
