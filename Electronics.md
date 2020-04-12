@@ -7,6 +7,8 @@ The input generated voltage from the DC Motor is really small (in the mV range).
 
 ## Schematic Diagram
 ![Electronics Schematic Diagram](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/schematic%20diagram.png)
+From this schematic could be generate the PCB board shown in the following figure.
+![PCB Design](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/PCB%20design.png)
 
 ## ADC circuit
 The specifications of ADS1015 which has been chosen to convert signal will be provided in the table 1. 
