@@ -9,3 +9,7 @@
 ||M2 Ball joints|5.95||
 ||ID Brass tube|3.95||
 ||Acrylic sheets|free|Rankine Store|
+|Electronics|LM324|0.40|Rankine Store|
+||ADS1015|9||
+||Passives, wires, connectors|free|Rankine Store|
+||Total|||
