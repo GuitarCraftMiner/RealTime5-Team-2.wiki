@@ -10,3 +10,5 @@
 * [Electronics](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Electronics)
 
 * [Software](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Software)
+
+* [Side information](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Side-information)
