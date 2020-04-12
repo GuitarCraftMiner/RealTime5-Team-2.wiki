@@ -21,7 +21,7 @@ Table 1: Specifications of ADS1015 and the recommendded operating conditions
 
 *(Adapted from TEXAS INSTRUMENTS)*
 
-At first ADS1015 was expected to receive analog voltage alone from the wind turbine model which is quite small, however, the result after it has been tested is not as the expectation. Therefore, it requires an amplifier which could increase the signal, ... has been chosen for this circuit. 
+At first ADS1015 was expected to receive analog voltage alone from the wind turbine model which is quite small, however, the result after it has been tested is not as the expectation. Therefore, it requires an amplifier which could increase the signal, LM324 which is provided by the university has been chosen for this circuit. 
 
 
 ## PWM circuit
