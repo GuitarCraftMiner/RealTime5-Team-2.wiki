@@ -4,6 +4,8 @@
 |Mechanics|Steel rods (3mm)|2.52||
 ||Steel rods (2mm)|5.22||
 ||bearing (4mm)|4.74|School of Engineering Store and Order|
+||bearing (6mm)|3.68|School of Engineering Store and Order|
 ||Roller bearings (3mm)|5.04||
 ||M2 Ball joints|5.95||
 ||ID Brass tube|3.95||
+||Acrylic sheets|free|Rankine Store|
