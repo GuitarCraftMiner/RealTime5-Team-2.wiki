@@ -13,4 +13,4 @@
 ||ADS1015|9.00||
 ||S3003 Servo|5.99||
 ||Passives, wires, connectors|free|Rankine Store|
-||Total|||
+||Total:|46.49||
