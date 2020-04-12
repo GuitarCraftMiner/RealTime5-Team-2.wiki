@@ -10,6 +10,7 @@
 ||ID Brass tube|3.95||
 ||Acrylic sheets|free|Rankine Store|
 |Electronics|LM324|0.40|Rankine Store|
-||ADS1015|9||
+||ADS1015|9.00||
+||S3003 Servo|5.99||
 ||Passives, wires, connectors|free|Rankine Store|
 ||Total|||
