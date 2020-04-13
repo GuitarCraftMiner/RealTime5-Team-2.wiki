@@ -24,3 +24,7 @@ A proportional controller was designed to generate PWM pulse length according to
 Due to the impact of Covid-19, the op-amp circuit was not included during the software development. The input voltage range obtained from blowing air to the model turbine using a hair dryer is about 0-24 mV. Using this input voltage range, the accepted desired voltage was set to 10mV. An error is calculated from the difference between the desired voltage and actual voltage. If the error is more than 1 (actual voltage not within 10±1 mV), a new PWM pulse length is calculated using the formula shown below.
 
 ![PController](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/p_controller.PNG)
+
+To ensure the software respond in real-time, two threads were introduced. One to obtain the input voltage reading and the other to respond with a new PWM signal according to the readings obtained. The software diagram is shown below.
+
+![Software Diagram](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/software_diagram.png)
