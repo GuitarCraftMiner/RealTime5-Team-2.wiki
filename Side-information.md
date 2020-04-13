@@ -8,10 +8,10 @@
 ||Roller bearings (3mm)|5.04||
 ||M2 Ball joints|5.95||
 ||ID Brass tube|3.95||
-||Acrylic sheets|free|Rankine Store|
-|Electronics|Raspberry pi 3B|free|Course provided|
+||Acrylic sheets|Provided|Rankine Store|
+|Electronics|Raspberry pi 3B|Provided|Course provided|
 ||LM324|0.40|Rankine Store|
 ||ADS1015|9.00||
 ||S3003 Servo|5.99||
-||Passives, wires, connectors|free|Rankine Store|
+||Passives, wires, connectors|Provided|Rankine Store|
 ||Total|46.49||
