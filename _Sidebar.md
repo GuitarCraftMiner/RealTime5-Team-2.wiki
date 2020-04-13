@@ -11,4 +11,4 @@
 
 * [Software](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Software)
 
-* [Side information](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Side-information)
+* [Bill of Materials](https://github.com/GuitarCraftMiner/RealTime5-Team-2/wiki/Side-information)
