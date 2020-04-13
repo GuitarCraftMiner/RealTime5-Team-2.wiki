@@ -22,7 +22,7 @@ The swash plate in our design uses a single ordinary ball bearing, onto which la
 
 ![Swash Plate](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Swash_exploded.png)
 
-The rotor pitch is adjusted using a single S3001 servo linked to the stationary side of the swash plate. The swash plate is then connected to the turbine hub by miniature ball joints and steel rods used primarily for radio controlled cars and planes. The hub allows the blades to rotate around only one axis. There are three miniature roller bearings withing the hub that accommodates this.
+The rotor pitch is adjusted using a single S3003 servo linked to the stationary side of the swash plate. The swash plate is then connected to the turbine hub by miniature ball joints and steel rods used primarily for radio controlled cars and planes. The hub allows the blades to rotate around only one axis. There are three miniature roller bearings withing the hub that accommodates this.
 
 ![Hub Assembly](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Hub_exploded.png)
 
