@@ -28,3 +28,6 @@ Due to the impact of Covid-19, the op-amp circuit was not included during the so
 To ensure the software respond in real-time, two threads were introduced. One to obtain the input voltage reading and the other to respond with a new PWM signal according to the readings obtained. The software diagram is shown below.
 
 ![Software Diagram](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/software_diagram.png)
+
+With the controller in place, a graph shown below is obtained to show its response.
+![Graph](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Data.PNG)
