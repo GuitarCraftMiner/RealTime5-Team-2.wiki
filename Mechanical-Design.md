@@ -42,4 +42,12 @@ The last main piece of the assembly is the 'generator'. As this model is only in
 
 As the generator is designed to run at 3750 RPM at 3.3 V, it is geared to a 2:1 ratio with the main shaft. This way, we increase the generated voltage at any giver speed of rotation by two. Although a bigger gear ratio could have been used, it would have increased the force needed to spin the rotor so the rest of the signal amplification is done electronically (see the wiki page on electronics).
 
+## The tower and the nacelle
+
+The mechanism described above is constrained entirely to the nacelle of the turbine and is connected to the Raspberry PI by running wires down the tower to the base of the turbine, where the PI is located.The nacelle itself is made entirely from laser cur acrylic sheets. This makes it extremely fast to make if access to a laser cutter is possible. Most of the parts could also be made on a CNC, however, some refinement would be needed afterwards on the concave 90 degree corners where even the smallest machining bit will create a fillet instead of a sharp corner. Most of the structure is made from standard 6 mm cast acrylic and is easy to substitute with plywood or other sheet materials if necessary.
+
+The tower is the simplest part of the design, made from regular hardware store PVC piping. It has an acrylic base which keeps the tower upright, which is also shaped like a turbine for a bit of extra cringe.
+
+The turbine can be taken apart easily for easy transport and storage. All the connections are interference fit so the assembly is completely tool-less.
+
 ![Full_Assembly](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Assembly.png)
