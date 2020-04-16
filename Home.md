@@ -3,7 +3,7 @@
 **Team Members**
   - Cheren Chin
   - Thanchanok Juthamanee
-  - Marton Szafian
+  - Marton Szafian - Mechanical design, amplifier circuit
 
 ## Project Title: Adaptive Wind Turbine Blade Pitch Control
 ### Brief Description
