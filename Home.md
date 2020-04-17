@@ -1,8 +1,8 @@
 # Welcome to the RealTime5-Team-2 wiki!
 
 **Team Members**
-  - Cheren Chin
-  - Thanchanok Juthamanee
+  - Cheren Chin - Software Development and Analog Signal Processing
+  - Thanchanok Juthamanee - General Support
   - Marton Szafian - Mechanical design, amplifier circuit
 
 ## Project Title: Adaptive Wind Turbine Blade Pitch Control
