@@ -4,7 +4,7 @@ This project uses a Raspberry Pi as a central computer with added electronics de
 ## Block Diagram
 The input generated voltage from the DC Motor is really small (in the mV range). Therefore, an op-amp *(Operational Amplifier)* is added to amplify the signal. The Raspberry Pi does not read analog input signals, thus a 12-bit ADC *(Analogue-to-Digital Converter)* with 4 channels (ADS1015) is used to read the input voltage signal using the I2C communication bus. Depending on the input voltage readings obtained from the generator, a Pulse-Width-Modulation (PWM) control signal is sent to the servo motor which controls the blade pitch. This is done to keep the generator within proper operating limits.
 
-The ASD1015 was chosen as it is supported by the raspberry pi kelnel out of the box and therefore does not require any additional measures to make it compatible.
+The ASD1015 was chosen as it is supported by the Raspberry Pi kernel out of the box and therefore does not require any additional measures to make it compatible.
 
 ![Electronics Block Diagram](https://github.com/GuitarCraftMiner/RealTime5-Team-2/blob/master/images/Electronics_BD.png)
 
